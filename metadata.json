@@ -1,0 +1,6 @@
+{
+  "name": "School Management System",
+  "description": "Full-stack School Management System with dynamic Admin control, Teacher Portal, Student Portal, attendance tracking, examinations, report cards, fees, and live branding settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

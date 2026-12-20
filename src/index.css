@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --school-primary: #1d4ed8;
+  --school-primary-hover: #1e40af;
+  --school-accent: #0f2942;
+  --school-sidebar-bg: #0f1e3d;
+  --school-sidebar-text: #e2e8f0;
+  --school-sidebar-muted: #94a3b8;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    color: #0f172a;
+    background-color: #f8fafc;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.school-primary-bg {
+  background-color: var(--school-primary);
+}
+
+.school-primary-bg:hover {
+  background-color: var(--school-primary-hover);
+}
+
+.school-primary-text {
+  color: var(--school-primary);
+}
+
+.school-primary-border {
+  border-color: var(--school-primary);
+}
+
+.school-sidebar {
+  background-color: var(--school-sidebar-bg);
+  color: var(--school-sidebar-text);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-area {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+}
